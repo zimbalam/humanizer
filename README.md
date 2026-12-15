@@ -107,6 +107,10 @@ Now humanize this text:
 
 Humanizer follows the sample's rhythm, word choice, punctuation, and deliberate quirks, including dashes if you use them.
 
+### Vietnamese text
+
+For Vietnamese, Humanizer also reads [`languages/vi.md`](languages/vi.md): the Vietnamese forms of the main patterns, translation tells such as flat pronouns and English sentence structure, mixed dialects, and a read-aloud pass for scripts read by AI voices.
+
 ## How it works
 
 A language model writes whatever is most likely to come next, so by default it makes the choice that fits the widest range of readers and subjects. A person chooses for one reader and one subject. Every tell Humanizer looks for is a form of that default choice: a sentence that signals importance instead of adding a fact, rhythm or formatting applied by rule, an ordinary fact dressed as a pivotal one, text left over from the chat, or a reply that re-explains what the reader already knows.
