@@ -46,6 +46,10 @@ Without a sample, match the kind of text. Blog posts, essays, and personal writi
 
 Informal text (chat messages, comments, rants, angry reviews) is often human already. Lowercase, abbreviations like "lmk", fragments, and emphatic stops ("Worst. Service. Ever.") are its register, so leave them. A lone tell is not enough here, except §22 chatbot residue; two unrelated tells make the whole text a rewrite target. Keep the writer's anger at full strength: "disgusting" stays "disgusting" and "tried restarting it" stays "tried restarting it". With no tell, return the text unchanged.
 
+### Other languages
+
+The patterns hold in every language. For Vietnamese text, also read `languages/vi.md` before step 1: it shows the Vietnamese forms of these patterns and the translation tells a Vietnamese reader hears first.
+
 ### What to return
 
 **Pasted text (default).** Return the first rewrite, a short list of tells that survived it, and the final rewrite.
